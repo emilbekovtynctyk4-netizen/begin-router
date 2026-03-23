@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[776],{249(e,s,i){i.r(s),i.d(s,{default:()=>h});i(43);const t=i.p+"static/media/L570.c6d4805854a8340ff7da.webp";var a=i(579);const h=()=>(0,a.jsxs)("div",{children:[(0,a.jsx)("h2",{children:"Lexus"}),(0,a.jsx)("img",{style:{width:"100%",height:"100%"},src:t,alt:"Lexus"})]})}}]);
+//# sourceMappingURL=776.239a6eae.chunk.js.map

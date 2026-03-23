@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[169],{550(e,r,h){h.r(r),h.d(r,{default:()=>s});h(43);var i=h(579);const s=()=>(0,i.jsx)("div",{children:(0,i.jsx)("h1",{children:"Page 1"})})}}]);
+//# sourceMappingURL=169.3250ca40.chunk.js.map

@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/begin-router/static/css/main.f855e6bc.css",
+    "main.js": "/begin-router/static/js/main.fccbbe0a.js",
+    "static/js/544.4fd3c893.chunk.js": "/begin-router/static/js/544.4fd3c893.chunk.js",
+    "static/js/30.eaca9457.chunk.js": "/begin-router/static/js/30.eaca9457.chunk.js",
+    "static/js/69.4ae97b18.chunk.js": "/begin-router/static/js/69.4ae97b18.chunk.js",
+    "static/js/776.239a6eae.chunk.js": "/begin-router/static/js/776.239a6eae.chunk.js",
+    "static/js/169.3250ca40.chunk.js": "/begin-router/static/js/169.3250ca40.chunk.js",
+    "static/js/130.200a38cc.chunk.js": "/begin-router/static/js/130.200a38cc.chunk.js",
+    "static/js/551.6dd7b561.chunk.js": "/begin-router/static/js/551.6dd7b561.chunk.js",
+    "static/media/BMW.jpg": "/begin-router/static/media/BMW.a9716534feb0f80170e1.jpg",
+    "static/media/original.jpg": "/begin-router/static/media/original.587711ebb760d7f26a3c.jpg",
+    "static/media/Audi.webp": "/begin-router/static/media/Audi.6ae8956b2e7afb2f3a43.webp",
+    "static/media/L570.webp": "/begin-router/static/media/L570.c6d4805854a8340ff7da.webp",
+    "index.html": "/begin-router/index.html",
+    "main.f855e6bc.css.map": "/begin-router/static/css/main.f855e6bc.css.map",
+    "main.fccbbe0a.js.map": "/begin-router/static/js/main.fccbbe0a.js.map",
+    "544.4fd3c893.chunk.js.map": "/begin-router/static/js/544.4fd3c893.chunk.js.map",
+    "30.eaca9457.chunk.js.map": "/begin-router/static/js/30.eaca9457.chunk.js.map",
+    "69.4ae97b18.chunk.js.map": "/begin-router/static/js/69.4ae97b18.chunk.js.map",
+    "776.239a6eae.chunk.js.map": "/begin-router/static/js/776.239a6eae.chunk.js.map",
+    "169.3250ca40.chunk.js.map": "/begin-router/static/js/169.3250ca40.chunk.js.map",
+    "130.200a38cc.chunk.js.map": "/begin-router/static/js/130.200a38cc.chunk.js.map",
+    "551.6dd7b561.chunk.js.map": "/begin-router/static/js/551.6dd7b561.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.fccbbe0a.js"
+  ]
+}
